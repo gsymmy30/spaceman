@@ -1,0 +1,5 @@
+{
+  "name": "Cosmic Flow Visualizer",
+  "description": "An interactive music visualizer that generates a warp-speed journey through space synced to your audio, with AI-generated planetary destination logs.",
+  "requestFramePermissions": []
+}
